@@ -1,0 +1,34 @@
+{
+  "subdirs":
+  [
+    { "dir":"01 Za rad" },
+    { "dir":"02 Bas Kontra" },
+    { "dir":"03 BASS KIDA" },
+    { "dir":"04 V 50" },
+    { "dir":"05 Piano" },
+    { "dir":"Buric 1" },
+    { "dir":"Buric 2" },
+    { "dir":"Buric 3" },
+    { "dir":"Buric 4" },
+    { "dir":"Pratnja Band" },
+    { "dir":"FINGER" },
+    { "dir":"Harm+mix" },
+    { "dir":"User 9" },
+    { "dir":"Nesa 1" },
+    { "dir":"Nesa my Solo" },
+    { "dir":"DX I JV" },
+    { "dir":"Radi boje" },
+    { "dir":"Strings & Orch" },
+    { "dir":"Team Boje pratnja" },
+    { "dir":"Terce Durske" },
+    { "dir":"Terce molske" },
+    { "dir":"Terce Molske 2" },
+    { "dir":"Terce Molske 3" },
+    { "dir":"User 7" },
+    { "dir":"User 8" },
+    { "dir":"Meho boje" },
+    { "dir":"Zeljko boje solo" },
+    { "dir":"Zeljko solo 2" },
+    { "dir":"Zeljko terce" }
+  ]
+}
